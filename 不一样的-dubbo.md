@@ -7,4 +7,4 @@
 
 ## 目录
 
-- 不一样的 DUBBO：simple-demo [预告]()
+- 不一样的 DUBBO：simple-demo [预告](https://github.com/WildChildren/incubator-dubbo/wiki/不一样的-DUBBO：simple-demo)
