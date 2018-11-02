@@ -1,2 +1,2 @@
 - [home](https://github.com/WildChildren/incubator-dubbo/wiki/不一样的-dubbo)
-  - 不一样的 DUBBO：simple-demo[预告](https://github.com/WildChildren/incubator-dubbo/wiki/不一样的-DUBBO：simple-demo)  [#1](https://github.com/WildChildren/incubator-dubbo/wiki/%231：不一样的-DUBBO：simple-demo)
+  - 不一样的 DUBBO：simple-demo[预告](https://github.com/WildChildren/incubator-dubbo/wiki/不一样的-DUBBO：simple-demo)  [#1](https://github.com/WildChildren/incubator-dubbo/wiki/%231：不一样的-DUBBO：simple-demo) [#2](https://github.com/WildChildren/incubator-dubbo/wiki/%232%EF%BC%9A%E4%B8%8D%E4%B8%80%E6%A0%B7%E7%9A%84-DUBBO%EF%BC%9Asimple-demo)
